@@ -1463,7 +1463,8 @@ button {
 }
 .route-planner-panel {
   top: 16px;
-  right: 16px;
+  right: 58px;
+  left: auto;
   width: 300px;
   padding: 0;
   overflow: visible;
