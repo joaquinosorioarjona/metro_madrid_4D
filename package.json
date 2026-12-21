@@ -11,14 +11,15 @@
     "validate:routes": "node scripts/validate-routes.js"
   },
   "dependencies": {
+    "@turf/turf": "^7.2.0",
+    "@vercel/speed-insights": "^2.1.1",
     "cors": "latest",
+    "dotenv": "^16.4.7",
     "express": "latest",
     "maplibre-gl": "latest",
-    "react": "latest",
-    "react-dom": "latest",
-    "dotenv": "^16.4.7",
     "pg": "^8.13.1",
-    "@turf/turf": "^7.2.0"
+    "react": "latest",
+    "react-dom": "latest"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "latest",

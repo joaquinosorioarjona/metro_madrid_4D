@@ -1,5 +1,6 @@
 
 import { useEffect, useState } from "react";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import MapView from "./components/MapView.jsx";
 
 import {
@@ -814,6 +815,7 @@ const serviceDateKey = [
         </div>
       )}
 
+      <SpeedInsights />
     </main>
   );
 }
